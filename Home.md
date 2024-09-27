@@ -4,4 +4,4 @@ Bienvenidos
 
 
 ### Para mas informacion
-Escribame aqui
+[Escribame aqui](Contact)
